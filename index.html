@@ -3,379 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="NexusM&Aの社長不在90日診断。社長が不在でも会社が回るか、10問で匿名確認できます。会社名・電話番号は不要です。">
-  <title>社長不在90日診断 | NexusM&A</title>
-  <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://yuematsu-afk.github.io/nexus-ma/#organization",
-        "name": "SASAERU合同会社",
-        "email": "y.uematsu@sasa-eru.com",
-        "areaServed": "JP"
-      },
-      {
-        "@type": "WebApplication",
-        "@id": "https://yuematsu-afk.github.io/nexus-ma/#diagnosis",
-        "name": "NexusM&A 社長不在90日診断",
-        "url": "https://yuematsu-afk.github.io/nexus-ma/",
-        "description": "社長が90日不在でも会社が回るかを10問で確認する、経営者向けの匿名セルフチェックです。",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "isAccessibleForFree": true,
-        "inLanguage": "ja",
-        "provider": {
-          "@id": "https://yuematsu-afk.github.io/nexus-ma/#organization"
-        }
-      }
-    ]
-  }
-  </script>
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'self'; form-action 'self' mailto:; object-src 'none'">
-  <link rel="canonical" href="https://yuematsu-afk.github.io/nexus-ma/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="社長不在90日診断 | NexusM&A">
-  <meta property="og:description" content="NexusM&Aの社長不在90日診断。社長が不在でも会社が回るか、10問で匿名確認できます。会社名・電話番号は不要です。">
-  <meta property="og:url" content="https://yuematsu-afk.github.io/nexus-ma/">
-  <meta property="og:image" content="https://yuematsu-afk.github.io/nexus-ma/social-card.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="社長不在90日診断 | NexusM&A">
-  <meta name="twitter:description" content="NexusM&Aの社長不在90日診断。社長が不在でも会社が回るか、10問で匿名確認できます。会社名・電話番号は不要です。">
-  <meta name="twitter:image" content="https://yuematsu-afk.github.io/nexus-ma/social-card.png">
+  <meta name="robots" content="noindex, follow">
+  <meta http-equiv="refresh" content="0; url=https://yuematsu-afk.github.io/nexusma/#/diagnosis">
+  <link rel="canonical" href="https://yuematsu-afk.github.io/nexusma/#/diagnosis">
+  <title>NexusM&A 社長不在90日診断へ移動します</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: "Noto Sans JP", system-ui, sans-serif;
+      color: #f7f2e9;
+      background: #0a1a30;
+      line-height: 1.8;
+    }
+    main {
+      width: min(680px, calc(100% - 40px));
+      border: 1px solid rgba(201, 169, 97, 0.42);
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-family: serif;
+      font-weight: 500;
+    }
+    a {
+      color: #d9bd80;
+    }
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">本文へ移動</a>
-  <aside class="configuration-warning" id="configuration-warning" hidden>
-    <strong>現在は公開準備中です</strong>
-    <span>診断は試せますが、相談受付はまだ開始していません。</span>
-  </aside>
-  <header class="site-header">
-    <a class="brand" href="#main-content" aria-label="社長不在90日診断 トップ">
-      <span class="brand-mark">90</span>
-      <span><span data-service-name>NexusM&A</span>｜社長不在診断</span>
-    </a>
-    <span class="privacy-label">匿名・電話番号不要</span>
-  </header>
-
-  <main id="main-content">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow" id="hero-eyebrow">経営者のための無料セルフチェック</p>
-        <h1 id="hero-title">明日から社長が<br><strong>90日不在</strong>でも、<br>会社は回りますか？</h1>
-        <p class="lead" id="hero-lead">
-          売上、決裁、資金繰り、顧客対応。社長に集中している仕事と、
-          今から準備できる選択肢を10問で整理します。
-        </p>
-        <button class="primary-button" type="button" data-start>
-          3分で匿名診断する
-          <span aria-hidden="true">→</span>
-        </button>
-        <ul class="trust-list" aria-label="診断の特徴">
-          <li>会社名の入力なし</li>
-          <li>電話番号の入力なし</li>
-          <li>営業電話は一切なし</li>
-        </ul>
-      </div>
-
-      <aside class="hero-card" aria-label="90日診断の概要">
-        <div class="day-counter">
-          <span>DAY</span>
-          <strong>90</strong>
-        </div>
-        <p>社長がいなくても止めたくないもの</p>
-        <div class="risk-grid">
-          <span>資金繰り</span>
-          <span>顧客対応</span>
-          <span>意思決定</span>
-          <span>従業員</span>
-        </div>
-      </aside>
-    </section>
-
-    <section class="problem-section">
-      <div>
-        <p class="section-number">01</p>
-        <h2>これは売却診断ではありません</h2>
-      </div>
-      <div class="problem-copy">
-        <p>
-          「自分しか分からない仕事が多い」「休みたくても休めない」。
-          それは経営者の能力不足ではなく、会社の成長過程で起きやすい構造上の問題です。
-        </p>
-        <p>
-          診断後は、業務標準化、幹部育成、外部委託、提携、第三者承継を横並びで提示します。
-          今すぐ会社を譲る予定がなくても利用できます。
-        </p>
-      </div>
-    </section>
-
-    <section class="diagnosis-shell" id="diagnosis" aria-labelledby="diagnosis-title">
-      <div class="diagnosis-intro" id="diagnosis-intro">
-        <p class="section-number">02</p>
-        <h2 id="diagnosis-title">10問で確認する</h2>
-        <p>直感に近い回答を選んでください。回答内容はこの端末内だけで処理され、外部へ送信されません。</p>
-        <ul class="diagnosis-topics" aria-label="診断する領域">
-          <li>意思決定</li>
-          <li>顧客関係</li>
-          <li>資金情報</li>
-          <li>人材</li>
-          <li>業務情報</li>
-          <li>将来体制</li>
-        </ul>
-        <p class="precheck-link"><a href="methodology.html">質問の考え方と判定方法を先に確認する</a></p>
-        <button class="secondary-button" type="button" data-start>診断を始める</button>
-      </div>
-
-      <div class="quiz-panel" id="quiz-panel" hidden>
-        <div class="progress-row">
-          <span id="progress-label">質問 1 / 10</span>
-          <div class="progress-track" aria-hidden="true">
-            <span id="progress-bar"></span>
-          </div>
-        </div>
-        <form id="quiz-form">
-          <fieldset>
-            <legend id="question-text"></legend>
-            <div class="answer-list" id="answer-list"></div>
-          </fieldset>
-          <div class="quiz-actions">
-            <button class="text-button" id="back-button" type="button">← 前の質問</button>
-          </div>
-        </form>
-      </div>
-
-      <div class="result-panel" id="result-panel" hidden aria-live="polite" tabindex="-1">
-        <p class="result-kicker">診断結果</p>
-        <div class="result-heading">
-          <div>
-            <span>社長依存度</span>
-            <h2 id="result-level"></h2>
-          </div>
-          <div class="score-ring">
-            <strong id="result-score">0</strong>
-            <span>/ 20</span>
-          </div>
-        </div>
-        <p class="method-link"><a href="methodology.html">判定方法と、この診断で分からないこと</a></p>
-        <p class="result-summary" id="result-summary"></p>
-
-        <div class="priority-card">
-          <span>最初に確認したい領域</span>
-          <h3 id="priority-title"></h3>
-          <p id="priority-copy"></p>
-        </div>
-
-        <div class="action-plan">
-          <h3>結果に応じた90日行動計画</h3>
-          <div class="timeline-grid">
-            <article>
-              <span>最初の7日</span>
-              <strong id="plan-week-title"></strong>
-              <p id="plan-week-copy"></p>
-            </article>
-            <article>
-              <span>30日以内</span>
-              <strong id="plan-month-title"></strong>
-              <p id="plan-month-copy"></p>
-            </article>
-            <article>
-              <span>90日以内</span>
-              <strong id="plan-quarter-title"></strong>
-              <p id="plan-quarter-copy"></p>
-            </article>
-          </div>
-        </div>
-
-        <div class="options-block">
-          <h3>考えられる5つの選択肢</h3>
-          <div class="option-list" id="option-list"></div>
-        </div>
-
-        <div class="succession-note">
-          <p class="eyebrow">第三者承継という選択肢</p>
-          <h3>会社を「売る」以外の形もあります</h3>
-          <p>
-            経営者が一定期間残る、株式の一部だけを譲る、社名や雇用を維持するなど、
-            承継の形は一つではありません。まず他の改善策と比較して、自社に合うかを整理できます。
-          </p>
-        </div>
-
-        <div class="next-actions">
-          <h3>次にできること</h3>
-          <button class="action-card" type="button" data-action="self">
-            <strong>自分で改善を始める</strong>
-            <span>診断結果を印刷・PDF保存する</span>
-          </button>
-          <button class="action-card" id="anonymous-question" type="button" data-consultation="question">
-            <strong>会社名なしで相談メモを作る</strong>
-            <span>希望条件を整理してから、自分の意思で送信</span>
-          </button>
-          <button class="action-card accent" id="online-consultation" type="button" data-consultation="meeting">
-            <strong>オンライン相談の準備をする</strong>
-            <span>電話番号不要。無断で電話連絡はしません</span>
-          </button>
-        </div>
-
-        <button class="text-button restart-button" id="restart-button" type="button">診断をやり直す</button>
-      </div>
-    </section>
-
-    <section class="principles">
-      <p class="section-number">03</p>
-      <h2>この診断が守ること</h2>
-      <div class="principle-grid">
-        <article>
-          <span>01</span>
-          <h3>追いかけない</h3>
-          <p>電話番号を取得せず、希望していない営業連絡は行いません。</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>決めつけない</h3>
-          <p>M&Aだけを正解にせず、社内改善を含む選択肢を比較します。</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>煽らない</h3>
-          <p>会社の価値や譲渡可能性を、根拠なく断定することはありません。</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="faq-section">
-      <p class="section-number">04</p>
-      <h2>相談前によくある疑問</h2>
-      <details>
-        <summary>売却する気がなくても使えますか？</summary>
-        <p>使えます。社内改善、幹部育成、外部委託、提携を含めて比較するための診断です。</p>
-      </details>
-      <details>
-        <summary>診断すると営業されますか？</summary>
-        <p>診断だけでは連絡先を取得できないため、営業連絡はできません。相談文の送信もご本人の操作が必要です。</p>
-      </details>
-      <details>
-        <summary>会社名を明かさず相談できますか？</summary>
-        <p>初期段階では会社名、所在地、取引先名を伏せ、一般的な選択肢と進め方だけを確認できます。</p>
-      </details>
-      <details>
-        <summary>第三者承継を選ぶと何が決まりますか？</summary>
-        <p>相談しただけでは何も決まりません。情報開示、候補先への打診、条件交渉は、それぞれご本人の同意を得て進めます。</p>
-      </details>
-    </section>
-
-    <section class="resource-section">
-      <p class="section-number">05</p>
-      <h2>まだ診断せず、先に読んで考える</h2>
-      <div class="resource-grid">
-        <a href="article-president-cannot-rest.html">
-          <span>経営体制</span>
-          <strong>社長が休めない会社で、最初に見直す5つのこと</strong>
-        </a>
-        <a href="article-no-successor.html">
-          <span>経営承継</span>
-          <strong>後継者が決まっていない会社が、今からできること</strong>
-        </a>
-      </div>
-    </section>
+  <main>
+    <h1>NexusM&A 社長不在90日診断へ移動します</h1>
+    <p>診断ページは既存のNexusM&A公式サイトへ統合されました。</p>
+    <p><a href="https://yuematsu-afk.github.io/nexusma/#/diagnosis">移動しない場合はこちらをクリックしてください</a></p>
   </main>
-
-  <dialog class="consultation-dialog" id="consultation-dialog">
-    <form method="dialog" class="dialog-card" id="consultation-form">
-      <div class="dialog-heading">
-        <div>
-          <p class="eyebrow">会社名なしで作成できます</p>
-          <h2>相談メモを作る</h2>
-        </div>
-        <button class="dialog-close" type="button" id="dialog-close" aria-label="閉じる">×</button>
-      </div>
-
-      <p class="dialog-description">
-        入力内容はこの端末内で相談文に変換します。このページから外部へ自動送信されることはありません。
-      </p>
-      <ul class="dialog-privacy-list">
-        <li>相談文を作っただけでは送信されません</li>
-        <li>送信しても契約や候補先への打診は始まりません</li>
-        <li>メール送信時は、送信元メールアドレスが受付先へ伝わります</li>
-      </ul>
-
-      <label class="field">
-        <span>いま最も近い悩み</span>
-        <select id="concern-field">
-          <option value="社長に業務が集中している">社長に業務が集中している</option>
-          <option value="後継者が決まっていない">後継者が決まっていない</option>
-          <option value="採用や幹部育成が進まない">採用や幹部育成が進まない</option>
-          <option value="今後の成長や独立継続に不安がある">今後の成長や独立継続に不安がある</option>
-          <option value="廃業と承継を比較したい">廃業と承継を比較したい</option>
-        </select>
-      </label>
-
-      <fieldset class="field check-field">
-        <legend>できれば守りたいもの（複数選択可）</legend>
-        <label><input type="checkbox" name="protect" value="従業員の雇用"> 従業員の雇用</label>
-        <label><input type="checkbox" name="protect" value="社名・ブランド"> 社名・ブランド</label>
-        <label><input type="checkbox" name="protect" value="取引先との関係"> 取引先との関係</label>
-        <label><input type="checkbox" name="protect" value="技術・製品"> 技術・製品</label>
-      </fieldset>
-
-      <label class="field">
-        <span>検討時期</span>
-        <select id="timing-field">
-          <option value="まだ決めていない">まだ決めていない</option>
-          <option value="1年以内">1年以内</option>
-          <option value="1～3年以内">1～3年以内</option>
-          <option value="3年以上先">3年以上先</option>
-        </select>
-      </label>
-
-      <label class="field">
-        <span>聞いてみたいこと（任意）</span>
-        <textarea id="question-field" rows="4" maxlength="200" aria-describedby="question-counter" placeholder="例：従業員に知られずに、選択肢だけ確認できますか？"></textarea>
-        <small id="question-counter">0 / 200文字</small>
-      </label>
-
-      <div class="generated-note" id="generated-note" hidden>
-        <label class="field">
-          <span>作成された相談文</span>
-          <textarea id="consultation-output" rows="9" readonly></textarea>
-        </label>
-        <p id="contact-status" class="contact-status"></p>
-      </div>
-
-      <div class="dialog-actions">
-        <button class="secondary-button" id="generate-note" type="button">相談文を作成する</button>
-        <button class="copy-button" id="copy-note" type="button" hidden>相談文をコピー</button>
-        <button class="copy-button accent-link" id="send-note" type="button" hidden>コピーしてメールを開く</button>
-      </div>
-    </form>
-  </dialog>
-
-  <footer>
-    <p><span data-service-name>NexusM&A</span>｜運営：<span data-operator-name>SASAERU合同会社</span></p>
-    <p>
-      本診断は簡易的なセルフチェックであり、法務・税務・企業価値に関する専門的判断を提供するものではありません。
-      <a href="methodology.html">判定方法</a>
-      <a href="service-policy.html">相談・支援方針</a>
-      <a href="privacy.html">プライバシー方針</a>
-    </p>
-  </footer>
-
-  <aside class="consent-banner" id="consent-banner" hidden aria-label="アクセス解析の確認">
-    <div>
-      <strong>匿名の利用状況を改善に使ってもよいですか？</strong>
-      <p>診断回答や相談内容は送信しません。ページ表示、診断開始・完了などの操作だけを記録します。</p>
-    </div>
-    <div class="consent-actions">
-      <button type="button" class="copy-button" id="decline-analytics">送信しない</button>
-      <button type="button" class="copy-button accent-link" id="accept-analytics">同意する</button>
-    </div>
-  </aside>
-
-  <script src="config.js"></script>
-  <script src="logic.js"></script>
-  <script src="app.js"></script>
 </body>
 </html>

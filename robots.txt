@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /metrics.html
+
+Sitemap: https://yuematsu-afk.github.io/nexusma/sitemap.xml
